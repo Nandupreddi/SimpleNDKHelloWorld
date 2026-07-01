@@ -1,0 +1,53 @@
+# IDE
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.DS_Store
+
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local machine config
+local.properties
+
+# Android generated
+captures/
+outputs/
+generated/
+.externalNativeBuild/
+.cxx/
+
+# NDK / CMake
+cmake-build-debug/
+cmake-build-release/
+obj/
+
+# Logs
+*.log
+
+# OS junk
+Thumbs.db
+
+# Security / Keystore
+*.jks
+*.keystore
+
+# APK / AAB
+*.apk
+*.ap_
+*.aab
+
+# Cache
+.cache/
+
+# Gradle Wrapper (must be committed)
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+!gradlew
+!gradlew.bat
